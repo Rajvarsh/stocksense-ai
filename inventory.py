@@ -1,7 +1,7 @@
 def validate_inventory(stock,daily_sales):
     if not isinstance(stock,(int,float)) or isinstance(stock,bool):
         raise TypeError("stock must be a number")
-    if not isinstance(daily_sales,(int,float)) or isinstance(stock,bool):
+    if not isinstance(daily_sales,(int,float)) or isinstance(daily_sales,bool):
         raise TypeError("Daily Sales must be a number")
 
 
