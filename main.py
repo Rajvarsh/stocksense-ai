@@ -12,7 +12,7 @@ def main():
         {"name": "Monitor", "stock": "abc", "daily_sales": 10},
         {"name": "Printer", "stock": None, "daily_sales": 5}
     ]
-
+    print("StockSense AI - Inventory Report")
     for product in products:
 
         print(f"Product: {product['name']}")
